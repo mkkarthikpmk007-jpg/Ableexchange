@@ -1,0 +1,10 @@
+{
+  "name": "AbleXchange",
+  "description": "Indian Sign Language learning, scenario practice, verifiable QR credential, ISL Champion network, and PwD employment platform.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
